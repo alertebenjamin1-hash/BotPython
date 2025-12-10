@@ -17,6 +17,11 @@ class EvalBot(commands.Bot):
 
     async def setup_hook(self):
         # Chargement des cogs
+        await self.load_extension("cogs.welcome")
+        await self.load_extension("cogs.help")
+        await self.load_extension("cogs.welcome")
+
+
         await self.load_extension("cogs.stats")
         await self.load_extension("cogs.quiz")
         await self.load_extension("cogs.collections")

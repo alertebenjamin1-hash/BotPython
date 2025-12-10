@@ -1,7 +1,16 @@
 {
-    "1291399274373976146": {
-        "messages": 7,
-        "commands_used": 0,
-        "xp": 7
+    "687695487196725288": {
+        "money": 110,
+        "inventory": [
+            {
+                "id": "d5143cec",
+                "name": "Carte usée",
+                "rarity": "commun"
+            }
+        ],
+        "xp": 18,
+        "messages": 3,
+        "commands_used": 4,
+        "quiz_score": 2
     }
 }
