@@ -1,0 +1,13 @@
+# Environnement virtuel
+.venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Secrets / config locale
+.env
+
+# Données générées
+data/*.json
+!data/users.json
